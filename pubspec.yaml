@@ -2,7 +2,7 @@ name: lazy_tree_table
 description: >-
   Multi-column Flutter tree table that lazy-loads each branch, with
   virtualized rows, drag-and-drop reorder, tri-state selection and RTL.
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/MohoCoder1/lazy_tree_table
 repository: https://github.com/MohoCoder1/lazy_tree_table
 issue_tracker: https://github.com/MohoCoder1/lazy_tree_table/issues

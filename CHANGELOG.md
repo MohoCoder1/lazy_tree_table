@@ -1,3 +1,7 @@
+## 0.1.1
+
+* Docs: link to the article about the package.
+
 ## 0.1.0
 
 * First release.
