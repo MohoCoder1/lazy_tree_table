@@ -18,6 +18,10 @@ with built-in Persian and Arabic strings.
 
 **[Live demo](https://mohocoder1.github.io/lazy_tree_table/)**
 
+For flat, paginated lists, see the sibling package
+[paged_admin_table](https://pub.dev/packages/paged_admin_table) and
+[the article about it](https://medium.com/@mohocoder/admin-tables-in-flutter-that-dont-load-your-whole-database-c53f6ff58bd4).
+
 ## Features
 
 - **Lazy loading per branch.** `rootsFetcher` and `childrenFetcher`. A
