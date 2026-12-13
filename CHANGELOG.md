@@ -1,6 +1,6 @@
 ## 0.1.1
 
-* Docs: link to the article about the package.
+* Docs: link to the sibling package paged_admin_table and its article.
 
 ## 0.1.0
 
